@@ -1,0 +1,2 @@
+# BytesToFile
+A simple tool made to rip music assets from a certain Unity game. The game uses the WWise engine and as such the music files cannot be found as Audioclips but instead appear as MonoBehaviors with a single array that basically contains the wem file. This programs expects the json dump of the asset made with a tool like Asset Studio and from where it will take the raw bytes and write them into a wem file. Once there you only need a program to convert those wem into ogg or use the foobar2000 plugin that allows you to play those wem files like I did.
